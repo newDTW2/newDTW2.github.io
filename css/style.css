@@ -27,6 +27,13 @@ body {
   margin: 0 auto;
 }
 
+#page-title {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: normal;
+  text-align: center;
+}
+
 #canvas-container {
   margin-bottom: 16px;
 }
